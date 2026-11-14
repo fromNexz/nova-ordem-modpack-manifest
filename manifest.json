@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "modpack": {
-    "version": "1.1.8",
+    "version": "1.1.9",
     "id": "nova-ordem",
     "loaderVersion": "47.4.0",
     "minecraft": "1.20.1",
@@ -794,10 +794,10 @@
       "required": true
     },
     {
-      "path": "mods/novaordem-1.1.4-preview.9.jar",
-      "sha256": "bd2765ac6de47039d252c388213fd9cf3b7dd974264856e83393a85e5f66ad54",
-      "size": 22386267,
-      "url": "https://raw.githubusercontent.com/fromNexz/nova-ordem-modpack-manifest/main/mods/novaordem-1.1.4-preview.9.jar",
+      "path": "mods/novaordem-1.1.4-preview.11.jar",
+      "sha256": "31bb534b41ac0e1950d3ba5e7db5522e5eaca84255e0c56a2566d139e0001b2d",
+      "size": 22392755,
+      "url": "https://raw.githubusercontent.com/fromNexz/nova-ordem-modpack-manifest/main/mods/novaordem-1.1.4-preview.11.jar",
       "required": true
     },
     {
@@ -1124,6 +1124,8 @@
     }
   ],
   "removeFiles": [
+    "mods/novaordem-1.1.4-preview.9.jar",
+    "mods/novaordem-1.1.4-preview.10.jar",
     "mods/CustomSkinLoader_ForgeV2-14.28.jar",
     "mods/citadel-2.6.1-1.20.1.jar",
     "mods/cosmeticarmorreworked-1.20.1-v1a.jar",
